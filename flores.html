@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aviso Verde — Flores</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="flores/flores.jpg" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="flores-page">
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo">🌸</div>
+      <h1 class="title">Aviso Verde</h1>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Inicio</a>
+      <a href="planta.html">Plantas</a>
+      <a href="flores.html" class="active">Flores</a>
+      <a href="cuidados.html">Cuidados</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero hero-flores">
+      <h2>🌷 Galería de flores</h2>
+      <p>Colores, aromas y belleza natural. Descubrí distintos tipos de flores y sus cuidados.</p>
+    </section>
+
+    <section class="flores-grid">
+      <article class="flor-card" style="background-image: url('flores/rosas.jpg');">
+        <div class="overlay">
+          <h3>Rosas</h3>
+          <p>Clásicas y elegantes. Prefieren sol directo y riego moderado.</p>
+        </div>
+      </article>
+
+      <article class="flor-card" style="background-image: url('flores/girasol.jpg');">
+    
+        <div class="overlay">
+          <h3>Girasoles</h3>
+          <p>Simbolizan alegría. Necesitan mucha luz solar y suelo bien drenado.</p>
+        </div>
+      </article>
+
+      <article class="flor-card" style="background-image: url('flores/lavanda.jpg');">
+        <div class="overlay">
+          <h3>Lavanda</h3>
+          <p>Su aroma relajante la hace ideal para jardines y aromaterapia.</p>
+        </div>
+      </article>
+
+      <article class="flor-card" style="background-image: url('flores/tulipanes.jpg');">
+        <div class="overlay">
+          <h3>Tulipanes</h3>
+          <p>Delicados y de múltiples colores. Prosperan en climas templados.</p>
+        </div>
+      </article>
+
+      <article class="flor-card" style="background-image: url('flores/margarita.jpg');">
+        <div class="overlay">
+          <h3>Margaritas</h3>
+          <p>Sencillas y alegres, perfectas para jardines soleados.</p>
+        </div>
+      </article>
+
+      <article class="flor-card" style="background-image: url('flores/orquideas.jpg');">
+        <div class="overlay">
+          <h3>Orquídeas</h3>
+          <p>Elegantes y exóticas. Requieren humedad constante y sombra parcial.</p>
+        </div>
+      </article>
+
+      <article class="flor-card" style="background-image: url('flores/lirios.jpg');">
+        <div class="overlay">
+          <h3>Lirios</h3>
+          <p>Simbolizan pureza. Prefieren suelos húmedos y buena iluminación.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Aviso Verde — Inspiración floral 🌼</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+```
+
+---
+

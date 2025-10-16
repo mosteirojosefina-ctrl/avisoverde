@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aviso Verde — Cuidados</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="cuidados-page">
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo">🌿</div>
+      <h1 class="title">Aviso Verde</h1>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Inicio</a>
+      <a href="plantas.html">Plantas</a>
+      <a href="flores.html">Flores</a>
+      <a href="cuidados.html" class="active">Cuidados</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero hero-cuidados">
+      <h2>🌱 Consejos de Cuidado</h2>
+      <p>Mantené tus plantas y flores saludables con estos consejos esenciales.</p>
+    </section>
+
+    <section class="cuidados-grid">
+      <article class="cuidados-card" style="background-image: url('flores/sol.jpg');">
+        <div class="overlay">
+          <h3>💧 Riego adecuado</h3>
+          <p>Regá solo cuando la tierra esté seca al tacto. Evitá el exceso de agua para no dañar las raíces.</p>
+        </div>
+      </article>
+
+      <article class="cuidados-card" style="background-image: url('flores/sol.jpg');">
+        <div class="overlay">
+          <h3>☀️ Luz solar</h3>
+          <p>Colocá las plantas donde reciban luz natural. Algunas prefieren sombra parcial, otras sol directo.</p>
+        </div>
+      </article>
+
+      <article class="cuidados-card" style="background-image: url('flores/sol.jpg');">
+        <div class="overlay">
+          <h3>🌿 Poda regular</h3>
+          <p>Eliminá hojas y flores secas para favorecer el crecimiento saludable y mantener la estética.</p>
+        </div>
+      </article>
+
+      <article class="cuidados-card" style="background-image: url('flores/sol.jpg');">
+        <div class="overlay">
+          <h3>🌸 Nutrientes</h3>
+          <p>Utilizá fertilizantes naturales o compost una vez al mes para mejorar la calidad del suelo.</p>
+        </div>
+      </article>
+
+      <article class="cuidados-card" style="background-image: url('flores/sol.jpg');">
+        <div class="overlay">
+          <h3>🌬️ Ventilación</h3>
+          <p>Mantené tus plantas en espacios bien ventilados para prevenir hongos y exceso de humedad.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Aviso Verde — Cuidando la naturaleza 🌼</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

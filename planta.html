@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aviso Verde — Cuidados</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="flores/plantas.jpg" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+ <body class="plantas-page">
+<header class="site-header">
+  <div class="brand">
+    <div class="logo">🌿</div>
+    <h1 class="title">Aviso Verde</h1>
+  </div>
+  <nav class="nav">
+    <a href="index.html">Inicio</a>
+    <a href="planta.html" class="active">Plantas</a>
+    <a href="flores.html">Flores</a>
+    <a href="cuidados.html">Cuidados</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero hero-plantas">
+<h2>🌼 Guía de plantas</h2>
+<p>Explorá diferentes tipos de plantas, sus características y consejos para mantenerlas saludables.</p>
+</section>
+
+
+<section class="plantas-grid">
+<article class="planta-card" style="background-image: url('flores/suculentas.jpg');">
+<div class="overlay">
+<h3>Suculentas</h3>
+<p>Ideales para interiores y climas secos. Requieren poca agua y mucha luz solar.</p>
+</div>
+</article>
+
+
+<article class="planta-card" style="background-image: url('flores/tropicales.jpg');">
+<div class="overlay">
+<h3>Tropicales</h3>
+<p>De hojas grandes y verdes. Prefieren ambientes húmedos y cálidos.</p>
+</div>
+</article>
+
+
+<article class="planta-card" style="background-image: url('flores/interior.jpg');">
+<div class="overlay">
+<h3>De interior</h3>
+<p>Perfectas para decorar hogares. Requieren luz indirecta y riego moderado.</p>
+</div>
+</article>
+
+
+<article class="planta-card" style="background-image: url('flores/aromaticas.jpg');">
+<div class="overlay">
+<h3>Aromáticas</h3>
+<p>Como la menta o el romero, ideales para cocina y aromaterapia natural.</p>
+</div>
+</article>
+</section>
+</main>
+
+
+<footer class="site-footer">
+<p>© <span id="year"></span> Aviso Verde — Naturaleza con estilo 🌿</p>
+</footer>
+
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
